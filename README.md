@@ -21,6 +21,6 @@ I’m a passionate developer with experience in **Flutter, React Native, and Nex
 ### 📫 Connect With Me  
 - Portfolio: [naodtadele.com](https://naodtadele.com)  
 - Email: naodtadele1@gmail.com  
-- LinkedIn: [linkedin.com/in/naodtadele](https://linkedin.com/in/naodtadele)  
+- LinkedIn: [linkedin.com/in/naodtadele](https://linkedin.com/in/naodtadel)  
 
 🚀 **Always learning, always building.** Let’s create something awesome!  
